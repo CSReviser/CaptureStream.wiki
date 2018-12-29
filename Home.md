@@ -31,16 +31,31 @@ MacOSXは環境がないのでバイナリ作成、評価ができません。�
 
 使用するOSにあったファイルをダウンロードしてください。
 
+***
+# リリース
+## 安定版(master)
+[2018/12/27版](https://github.com/CSReviser/CaptureStream/releases/tag/20181227)
+講座ボタンを３個追加。基礎英語０、おもてなしの中国語、おもてなしのハングル講座を独立したボタンに設定。
 ### Windows版:32ビット
 CaptureStream-Windows-20181227.zip
 
-
 ### Ubuntu版:64ビット
 CaptureStream-Ubuntu-20181227.zip
+***
+## テスト／試行版(test)
+[2018/12/29版](https://github.com/CSReviser/CaptureStream/releases/tag/20181229)
+ボキャブライダー対応の試行版。
+### Windows版:32ビット
+CaptureStream-Windows-20181229.zip
+
+### Ubuntu版:64ビット
+CaptureStream-Ubuntu-20181229.zip
 
 
 ***
 # 制限事項
-CaptureStreamは高解像度ディスプレイ表示には非対応です。
+・CaptureStreamは高解像度ディスプレイ表示には非対応です。
 オリジナルツールのticketにダウンロードボタンが表示されない問題、高解像度、DPIなどのキーワードで報告されている問題です。プログラムを根本的に修正する必要がある為、対応できません。
 [CaptureStream Ticket](https://osdn.net/projects/capturestream/ticket/)
+
+・欧州系のまいにちXXX語は、１つのボタンに入門（初級）と応用（中級）を割り当てています。
