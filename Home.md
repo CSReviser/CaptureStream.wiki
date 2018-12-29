@@ -17,3 +17,7 @@ Welcome to the CaptureStream wiki!
 システム: Linux(Ubuntuなど), Windows
 
 高解像度ディスプレイ表示には非対応
+
+
+# **ダウンロード**
+[ダウンロード（releases）](https://github.com/CSReviser/CaptureStream/releases)
