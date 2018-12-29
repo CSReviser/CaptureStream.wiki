@@ -6,7 +6,7 @@ Welcome to the CaptureStream wiki!
 
 # **使い方** 
 ### Qt版（GUI版）
-・ダウンロードしたファイルを解凍し、語学講座ダウンローダフォルダの中にあるCaptureStream.exe(Windows)または CaptureStream(Linux)を実行してください。ダウンロードしたい講座名にチェックし、ダウンロードボタンをクリックします。
+・ダウンロードしたファイルを展開し、語学講座ダウンローダフォルダの中にあるCaptureStream.exe(Windows)または CaptureStream(Linux)を実行してください。ダウンロードしたい講座名にチェックし、ダウンロードボタンをクリックします。
 
 
 ・タスクスケジューラやcrontabで自動ダウンロードする場合は、引数として「-nogui」を渡してください。CaptureStream.iniの設定に従ってダウンロードを実行します。CaptureStream.iniの設定には通常通りアプリをGUIで起動し、必要な講座にチェックしたあと、プログラムを終了します。
