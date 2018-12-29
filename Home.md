@@ -12,3 +12,8 @@ Welcome to the CaptureStream wiki!
 ・タスクスケジューラやcrontabで自動ダウンロードする場合は、引数として「-nogui」を渡してください。CaptureStream.iniの設定に従ってダウンロードを実行します。CaptureStream.iniの設定には通常通りアプリをGUIで起動し、必要な講座にチェックしたあと、CaptureStreamを閉じます。
 
 ・新しいバージョンのアプリを使用してうまく動作しない場合、プログラムを終了し、プログラムと同じフォルダにある設定ファイル (CaptureStream.ini)を捨ててから再度、起動してください。Windowsで拡張子を表示する設定にしていない場合、フォルダの中の２つのCaptureStreamのうちサイズの小さいファイルを削除してください。
+
+### **システム要件**
+システム: Linux(Ubuntuなど), Windows
+
+高解像度ディスプレイ表示には非対応
