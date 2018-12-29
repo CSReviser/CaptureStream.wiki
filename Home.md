@@ -37,5 +37,5 @@ CaptureStream-Ubuntu-20181227.zip
 
 # 制限事項
 CaptureStreamは高解像度ディスプレイ表示には非対応です。
-オリジナルのticketにダウンロードボタンが表示されない問題、高解像度、DPIなどのキーワードで報告されている問題です。プログラムを根本的に修正が必要な為、対応できません。
+オリジナルのticketにダウンロードボタンが表示されない問題、高解像度、DPIなどのキーワードで報告されている問題です。プログラムを根本的に修正する必要がある為、対応できません。
 [CaptureStream ticket](https://osdn.net/projects/capturestream/ticket/)
