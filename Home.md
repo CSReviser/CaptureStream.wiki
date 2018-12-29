@@ -24,9 +24,11 @@ MacOSXは環境がないのでバイナリ作成、評価ができません。�
 # **ダウンロード**
 [ダウンロード（releases）](https://github.com/CSReviser/CaptureStream/releases)
 
-## Windows版:32ビット
+使用するOSにあったファイルをダウンロードしてください。
+
+### Windows版:32ビット
 CaptureStream-Windows-20181227.zip
 
 
-## Ubuntu版:64ビット
+### Ubuntu版:64ビット
 CaptureStream-Ubuntu-20181227.zip
