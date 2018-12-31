@@ -13,7 +13,7 @@
 ***
 ・[ラジリンガル](http://www.radilingual.com/how-to-install-radilingual/)
 
-・[NHK語学講座のラジオ番組ストリーミングを取得するRubyスクリプト](https://riocampos-tech.hatenablog.com/entry/20130731/)
+・[NHK語学講座のラジオ番組ストリーミングを取得するRubyスクリプト](https://riocampos-tech.hatenablog.com/entry/20130731/p1)
 
 ・[きゃぷる☆しゃべる](http://www.takanashi-it-factory.com/archives/1932#)
 ***
