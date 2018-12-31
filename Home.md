@@ -2,19 +2,8 @@
 Welcome to the CaptureStream wiki!
 ***
 ## **[概要](https://github.com/CSReviser/CaptureStream/wiki/%E6%A6%82%E8%A6%81)**
-
-***
 ## **[使い方](https://github.com/CSReviser/CaptureStream/wiki/%E4%BD%BF%E3%81%84%E6%96%B9)**
 
-### Qt版（GUI版）
-・ダウンロードしたファイルを展開し、語学講座ダウンローダフォルダの中にあるCaptureStream.exe(Windows)または CaptureStream(Linux)を実行してください。ダウンロードしたい講座名にチェックし、ダウンロードボタンをクリックします。
-
-
-・タスクスケジューラやcrontabで自動ダウンロードする場合は、引数として「-nogui」を渡してください。CaptureStream.iniの設定に従ってダウンロードを実行します。CaptureStream.iniの設定には通常通りアプリをGUIで起動し、必要な講座にチェックしたあと、プログラムを終了します。
-
-・新しいバージョンのアプリを使用してうまく動作しない場合、プログラムを終了し、プログラムと同じフォルダにある設定ファイル (CaptureStream.ini)を捨ててから再度、起動してください。Windowsで拡張子を表示する設定にしていない場合、フォルダの中の２つのCaptureStreamのうちサイズの小さいファイルを削除してください。
-
-***
 # **システム要件**
 システム: Linux(Ubuntuなど), Windows
 
