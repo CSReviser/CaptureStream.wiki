@@ -6,3 +6,5 @@
 
 ・[NHK語学講座をCaptureStreamでダウンロードできない不具合の直し方](http://iwllgiveitatry.com/english/capturestream-2/)
 
+***
+・[ラジリンガル](http://www.radilingual.com/how-to-install-radilingual/)
