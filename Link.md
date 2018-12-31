@@ -10,3 +10,4 @@
 ・[ラジリンガル](http://www.radilingual.com/how-to-install-radilingual/)
 
 ・[きゃぷる☆しゃべる](http://www.takanashi-it-factory.com/archives/1932#)
+***
