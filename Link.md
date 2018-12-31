@@ -8,6 +8,8 @@
 
 ・[NHK語学講座をCaptureStreamでダウンロードできない不具合の直し方](http://iwllgiveitatry.com/english/capturestream-2/)
 
+・[CaptureStream でNHK語学のダウンロードがうまく出来なかった場合の対処法](https://www.google.co.jp/amp/s/get-the-dream.com/2017092802-2/amp)
+
 ***
 ・[ラジリンガル](http://www.radilingual.com/how-to-install-radilingual/)
 
