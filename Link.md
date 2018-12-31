@@ -11,7 +11,7 @@
 ・[CaptureStream でNHK語学のダウンロードがうまく出来なかった場合の対処法](https://www.google.co.jp/amp/s/get-the-dream.com/2017092802-2/amp)
 
 ***
-・[ラジリンガル](http://www.radilingual.com/how-to-install-radilingual/)
+・[ラジリンガル](http://www.radilingual.com/)
 
 ・[NHK語学講座のラジオ番組ストリーミングを取得するRubyスクリプト](https://riocampos-tech.hatenablog.com/entry/20130731/p1)
 
