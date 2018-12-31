@@ -5,3 +5,5 @@
 [使い方](https://github.com/CSReviser/CaptureStream/wiki/%E4%BD%BF%E3%81%84%E6%96%B9)
 
 [システム要件](https://github.com/CSReviser/CaptureStream/wiki/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E8%A6%81%E4%BB%B6)
+
+[ダウンロード](https://github.com/CSReviser/CaptureStream/wiki/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)
