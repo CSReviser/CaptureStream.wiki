@@ -4,18 +4,8 @@ Welcome to the CaptureStream wiki!
 ## **[概要](https://github.com/CSReviser/CaptureStream/wiki/%E6%A6%82%E8%A6%81)**
 ## **[使い方](https://github.com/CSReviser/CaptureStream/wiki/%E4%BD%BF%E3%81%84%E6%96%B9)**
 
-# **システム要件**
-システム: Linux(Ubuntuなど), Windows
+## **[システム要件](https://github.com/CSReviser/CaptureStream/wiki/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E8%A6%81%E4%BB%B6)**
 
-高解像度ディスプレイ表示には非対応
-
-MacOSXは環境がないのでバイナリ作成、評価ができません。オリジナルツールの開発環境はMacなそうなのでバイナリをビルドすれば動作する可能性はあります。
-
-ファイル自体のダウンロードにはffmpegを利用します。ダウンロードに失敗する場合は ffmpegのバージョンを変更(アプリフォルダ内のffmpegを入替)することにより改善される場合があります。
-
-
-
-***
 # **ダウンロード**
 [ダウンロード（releases）](https://github.com/CSReviser/CaptureStream/releases)
 
