@@ -43,9 +43,4 @@ CaptureStream-Ubuntu-20181229.zip
 
 
 ***
-# 制限事項
-・CaptureStreamは高解像度ディスプレイ表示には非対応です。
-オリジナルツールのticketにダウンロードボタンが表示されない問題、高解像度、DPIなどのキーワードで報告されている問題です。プログラムを根本的に修正する必要がある為、対応できません。
-[CaptureStream Ticket](https://osdn.net/projects/capturestream/ticket/)
-
-・欧州系のまいにちXXX語は、１つのボタンに入門（初級）と応用（中級）を割り当てています。講座ボタンを追加すること自体は可能ですが、ボタンを増やすとオリジナルGUIを損なうので、最低限に留めたい考えです。
+## **[制限事項](https://github.com/CSReviser/CaptureStream/wiki/%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85)**
