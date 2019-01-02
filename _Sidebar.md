@@ -12,4 +12,4 @@
 
 [制限事項](https://github.com/CSReviser/CaptureStream/wiki/%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85)
 
-[Link](https://github.com/CSReviser/CaptureStream/wiki/Link)
+[Links](https://github.com/CSReviser/CaptureStream/wiki/Links)
