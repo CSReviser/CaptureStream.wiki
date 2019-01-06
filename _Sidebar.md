@@ -7,6 +7,6 @@
 * [制限事項](https://github.com/CSReviser/CaptureStream/wiki/%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85)
 * [FAQ](https://github.com/CSReviser/CaptureStream/wiki/FAQ)
 * [Screenshot](https://github.com/CSReviser/CaptureStream/wiki/Screenshot)
-* [Links](https://github.com/CSReviser/CaptureStream/wiki/Links)
 * [Author](https://github.com/CSReviser/CaptureStream/wiki/Author)
+* [Links](https://github.com/CSReviser/CaptureStream/wiki/Links)
 * [README.md](https://github.com/CSReviser/CaptureStream/blob/master/README.md)   
