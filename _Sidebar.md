@@ -8,4 +8,5 @@
 * [FAQ](https://github.com/CSReviser/CaptureStream/wiki/FAQ)
 * [Screenshot](https://github.com/CSReviser/CaptureStream/wiki/Screenshot)
 * [Links](https://github.com/CSReviser/CaptureStream/wiki/Links)
+* [Author](https://github.com/CSReviser/CaptureStream/wiki/Author)
 * [README.md](https://github.com/CSReviser/CaptureStream/blob/master/README.md)   
