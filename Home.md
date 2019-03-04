@@ -14,3 +14,4 @@ https://osdn.net/projects/capturestream/
 ### **[Screenshot](https://github.com/CSReviser/CaptureStream/wiki/Screenshot)**
 ### **[Author](https://github.com/CSReviser/CaptureStream/wiki/Author)**
 ### **[Links](https://github.com/CSReviser/CaptureStream/wiki/Links)**
+### **[Hi-DPI Solution](https://github.com/CSReviser/CaptureStream/wiki/Hi---DPI-Solution)**
