@@ -10,5 +10,5 @@
 * [スクリーンショット](https://github.com/CSReviser/CaptureStream/wiki/Screenshot)
 * [作者・改版者](https://github.com/CSReviser/CaptureStream/wiki/Author)
 * [リンク](https://github.com/CSReviser/CaptureStream/wiki/Links)
-* [高解像度ディスプレイ対応](https://github.com/CSReviser/CaptureStream/wiki/Hi---DPI-Solution)
+* [高解像度ディスプレイ対応](https://github.com/CSReviser/CaptureStream/wiki/%E9%AB%98%E8%A7%A3%E5%83%8F%E5%BA%A6DPI%E5%AF%BE%E5%BF%9C)
 * [README.md](https://github.com/CSReviser/CaptureStream/blob/master/README.md)   
