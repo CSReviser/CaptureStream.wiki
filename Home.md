@@ -14,5 +14,3 @@ https://osdn.net/projects/capturestream/
 ### **[Screenshot](https://github.com/CSReviser/CaptureStream/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88)**
 ### **[Author](https://github.com/CSReviser/CaptureStream/wiki/%E4%BD%9C%E8%80%85%E3%83%BB%E6%94%B9%E7%89%88%E8%80%85)**
 ### **[Links](https://github.com/CSReviser/CaptureStream/wiki/%E3%83%AA%E3%83%B3%E3%82%AF)**
-
-**
