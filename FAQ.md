@@ -1,7 +1,7 @@
 Q1:「ダウンロード失敗」と表示される。
 
 A1:ファイルのダウンロード自体はffmpegを使用しています。ダウンロードに失敗する場合は ffmpegのバージョンを変更(アプリフォルダ内のffmpegを入替)することにより改善される場合があります。
-[Links](https://github.com/CSReviser/CaptureStream/wiki/リンク)にffmpegを入替える方法を説明したサイトを紹介しています。ffmpegの入手は[「ツール」](https://github.com/CSReviser/CaptureStream/wiki/%E3%83%84%E3%83%BC%E3%83%AB)を参照ください。     
+[Links](https://github.com/CSReviser/CaptureStream/wiki/リンク)にffmpegを入替える方法を説明したサイトを紹介しています。ffmpegの入手は[「ツール」](https://github.com/CSReviser/CaptureStream/wiki/%E3%83%84%E3%83%BC%E3%83%AB)を参照してください。     
 ***
 Q2:ダウンロードボタンが表示されません。
 
