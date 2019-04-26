@@ -1,4 +1,4 @@
-※CSSファイル(stylesheet)内の「font-size」の数値を小さくする事により、改善する場合があるよう
+※qssファイル(stylesheet)内の「font-size」の数値を小さくする事により、改善する場合があるよう
 です。
 
   
