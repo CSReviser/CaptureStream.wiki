@@ -7,6 +7,7 @@
 * [ダウンロード](https://github.com/CSReviser/CaptureStream/wiki/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)
 * [制限事項](https://github.com/CSReviser/CaptureStream/wiki/%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85)
 * [FAQ](https://github.com/CSReviser/CaptureStream/wiki/FAQ)
+* [トラブルシュート](https://github.com/CSReviser/CaptureStream/wiki/%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%88)          
 * [スクリーンショット](https://github.com/CSReviser/CaptureStream/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88)
 * [作者・改版者](https://github.com/CSReviser/CaptureStream/wiki/%E4%BD%9C%E8%80%85%E3%83%BB%E6%94%B9%E7%89%88%E8%80%85)
 * [ツール](https://github.com/CSReviser/CaptureStream/wiki/%E3%83%84%E3%83%BC%E3%83%AB)
