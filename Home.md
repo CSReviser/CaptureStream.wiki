@@ -18,4 +18,4 @@ Please note this is forked, not the original author’s update, from [OSDN](http
 ### **[Author](https://github.com/CSReviser/CaptureStream/wiki/%E4%BD%9C%E8%80%85%E3%83%BB%E6%94%B9%E7%89%88%E8%80%85)**
 ### **[Tools](https://github.com/CSReviser/CaptureStream/wiki/%E3%83%84%E3%83%BC%E3%83%AB)**   
 ### **[Links](https://github.com/CSReviser/CaptureStream/wiki/%E3%83%AA%E3%83%B3%E3%82%AF)**
-### **[Simular SW](https://github.com/CSReviser/CaptureStream/wiki/類似ソフト)**
+### **[Similar SW](https://github.com/CSReviser/CaptureStream/wiki/類似ソフト)**
