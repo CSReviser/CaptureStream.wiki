@@ -4,7 +4,7 @@
 ※qssファイル(stylesheet)内の「font-size」の数値を小さくする事により、改善する場合があるよう
 です。
 
-(1)stylesheet-win.qssファイルの「font-size」の数値を小さな値(3～7)に変更してください。
+(1)stylesheet-win.qssファイルの「font-size」の数値を小さな値(3～7)に変更してください。最適な数値は環境によって異なります。
 ![test1](https://user-images.githubusercontent.com/46049273/56815390-34a56a00-687c-11e9-881b-c2a26872c398.png)
 
   
