@@ -3,7 +3,7 @@
         
 [最新版](https://csreviser.github.io/CaptureStream/)      
 
-[類似ソフト](https://github.com/CSReviser/CaptureStream/wiki/類似ソフト)      
+[類似アプリ](https://github.com/CSReviser/CaptureStream/wiki/類似ソフト)      
 
 [英語版Wikiホームページ](https://github.com/CSReviser/CaptureStream/wiki)      
 
