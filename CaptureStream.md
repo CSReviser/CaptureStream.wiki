@@ -1,4 +1,3 @@
-## **CaptureStream** 
 ようこそ CaptureStream wiki へ!  
 こちらは[OSDN](https://osdn.net/projects/capturestream/)からの派生版であり、オリジナル作者による改版ではない事にご注意下さい。  
         
