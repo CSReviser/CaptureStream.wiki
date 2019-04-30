@@ -1,5 +1,5 @@
 * [Home](https://github.com/CSReviser/CaptureStream/wiki)　　
-* [Home (For Japanese)](ttps://github.com/CSReviser/CaptureStream/wiki/CaptureStream)　　
+* [Home (For Japanese)](https://github.com/CSReviser/CaptureStream/wiki/CaptureStream)　　
 * [CaptureStream Web](https://csreviser.github.io/CaptureStream/)     
 * [README.md](https://github.com/CSReviser/CaptureStream/blob/master/README.md)   
 * [Original CaptureStream](http://capturestream.osdn.jp/)　　
