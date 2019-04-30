@@ -1,7 +1,8 @@
 ## **CaptureStream** 
 Welcome to the CaptureStream wiki!  
 Please note this is forked, not the original author’s update, from OSDN.  
-https://osdn.net/projects/capturestream/
+https://osdn.net/projects/capturestream/   
+[Japanese Version Home Page](https://github.com/CSReviser/CaptureStream/wiki/ホーム)     
 ***
 ### [Overview](https://github.com/CSReviser/CaptureStream/wiki/%E6%A6%82%E8%A6%81)    
 ### [Language course](https://github.com/CSReviser/CaptureStream/wiki/%E5%AF%BE%E5%BF%9C%E8%AC%9B%E5%BA%A7)
