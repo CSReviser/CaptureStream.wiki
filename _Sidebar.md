@@ -12,5 +12,6 @@
 * [作者・改版者](https://github.com/CSReviser/CaptureStream/wiki/%E4%BD%9C%E8%80%85%E3%83%BB%E6%94%B9%E7%89%88%E8%80%85)
 * [ツール](https://github.com/CSReviser/CaptureStream/wiki/%E3%83%84%E3%83%BC%E3%83%AB)
 * [リンク](https://github.com/CSReviser/CaptureStream/wiki/%E3%83%AA%E3%83%B3%E3%82%AF)  
+* [類似ソフト](https://github.com/CSReviser/CaptureStream/wiki/類似ソフト)        
 * [音声形式mp3](https://github.com/CSReviser/CaptureStream/wiki/%E9%9F%B3%E5%A3%B0%E5%BD%A2%E5%BC%8Fmp3)       
 * [README.md](https://github.com/CSReviser/CaptureStream/blob/master/README.md)   
