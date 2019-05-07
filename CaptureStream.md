@@ -2,6 +2,7 @@
 こちらは[OSDN](https://osdn.net/projects/capturestream/)からの派生版であり、オリジナル作者による改版ではない事にご注意下さい。  
         
 [最新版](https://csreviser.github.io/CaptureStream/)      
+
 [類似アプリ](https://github.com/CSReviser/CaptureStream/wiki/類似アプリ)      
 
 [英語版Wikiホームページ](https://github.com/CSReviser/CaptureStream/wiki)      
