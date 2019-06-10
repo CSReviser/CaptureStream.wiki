@@ -1,3 +1,3 @@
-Dropboxを経過する事により CaptureStreamでダウンロードしたファイルをAndroidスマホに同期させることができます。ここではAndroidスマホ側の設定例をご案内します。
+Dropboxを経由する事により CaptureStreamでダウンロードしたファイルをAndroidスマホに同期させることができます。ここではAndroidスマホ側の設定例をご案内します。
 ***
 【準備中】
