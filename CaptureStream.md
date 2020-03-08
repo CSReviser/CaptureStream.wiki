@@ -1,7 +1,7 @@
 ようこそ CaptureStream wiki へ!  
 こちらは[OSDN](https://osdn.net/projects/capturestream/)からの派生版であり、オリジナル作者による改版ではない事にご注意下さい。  
         
-[［お知らせ］](https://github.com/CSReviser/CaptureStream/お知らせ)
+[［お知らせ］](https://github.com/CSReviser/CaptureStream/wiki/お知らせ)
 
 [最新版](https://csreviser.github.io/CaptureStream/)      
 
