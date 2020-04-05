@@ -1,6 +1,6 @@
 ようこそ CaptureStream wiki へ!  
 こちらは[OSDN](https://osdn.net/projects/capturestream/)からの派生版であり、オリジナル作者による改版ではない事にご注意下さい。  
-尚、2020年度のNHKゴガクリニューアル(らじる★らじる)には非対応です。        
+尚、2020年度のNHKゴガクHPのリニューアル(らじる★らじる)には非対応です。        
 
 [［お知らせ］](https://github.com/CSReviser/CaptureStream/wiki/お知らせ)
 
