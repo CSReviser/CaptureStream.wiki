@@ -34,4 +34,5 @@ op5  :24k CBR　モノラル
 ※「ステレオ」はファイル形式が2CHということであり、AMラジオ放送の音声素材自体はモノラルです。　　　　
 
 
+※[拡張子の選択](https://github.com/CSReviser/CaptureStream/wiki/拡張子の選択)もご参照ください。
 
