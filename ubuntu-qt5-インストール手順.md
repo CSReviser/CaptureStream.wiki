@@ -9,5 +9,5 @@ sudo apt update && sudo apt upgrade -y
 終了したら以下のコマンドを実行してください。          
 
 sudo apt install qtbase5-dev qttools5-dev-tools qt5-default          
-上記は一行のコマンドです。
+上記は一行のコマンドです。         
 ※もしかしたら不足のモジュールを追加してインストールが必要かもしれません。
