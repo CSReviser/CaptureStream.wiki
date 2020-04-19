@@ -5,6 +5,7 @@ Ubuntu標準のqt4の環境では動作しないかもしれませんので、qt
 端末から以下のコマンドを実行します。          
 
 sudo apt update && sudo apt upgrade -y         
+上記は一行のコマンドです。
 終了したら以下のコマンドを実行してください。          
 
 sudo apt install qtbase5-dev qttools5-dev-tools qt5-default          
