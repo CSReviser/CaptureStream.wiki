@@ -5,6 +5,11 @@ UbuntuはOSが32bit/64bit版、qtがqt4、qt5と環境が様々あり、環境�
 端末から以下の手順でコマンドを実行します。            
 
 
+０．wgetのインストール(初回のみ)         
+***
+sudo apt install wget
+***
+
 １．ワークフォルダの作成       
 ***
 mkdir work                        
