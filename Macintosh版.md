@@ -10,5 +10,5 @@ CaptureStream.app
 　　　　┗　MacOS                   
 　　　　　　　┗　CaptureStream                
 
-※「CaptureStream.app」配下のファイルは全て必要と思います。
-※「ffmpeg」は別途準備が必要です。
+※「CaptureStream.app」配下のファイルは全て必要と思います。                            
+※「ffmpeg」は別途準備が必要です。                   
