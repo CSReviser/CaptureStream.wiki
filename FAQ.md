@@ -31,6 +31,6 @@ QT版では引数に「-nogui」を指定してください。ubuntu(Linux)で�
 ***
 Q6:OS:Macintosh版はありませんか？                  
 
-A6:Macintoshの環境がないのでバイナリ(実行ファイル)をビルドして評価できません。オリジナルの作者様はMacintoshで開発されていたようですので、お使いのMacintoshでソースファイルからビルドすれば動作する可能性はあります。
-ただし、特別な理由がなければMacintoshで動作確認された別のアプリの使用をお薦めします。[詳しくはこちら](https://github.com/CSReviser/CaptureStream/wiki/類似アプリ)                       
+A6:Macintoshの環境がないのでバイナリ(実行ファイル)をビルドして評価できません。オリジナルの作者様はMacintoshで開発されていたようですので、お使いのMacintoshでソースファイルからビルドすれば動作する可能性はあります。[詳しくはこちら](https://github.com/CSReviser/CaptureStream/wiki/Macintosh%E7%89%88)をご参照ください。                                    
+ただし、特別な理由がなければMacintoshで動作確認された別のアプリの使用をお薦めします。[類似アプリの詳細はこちら](https://github.com/CSReviser/CaptureStream/wiki/類似アプリ)                       
 ***
