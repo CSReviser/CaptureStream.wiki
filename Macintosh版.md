@@ -12,3 +12,4 @@ CaptureStream.app
 
 ※「CaptureStream.app」配下のファイルは全て必要と思います。                            
 ※「ffmpeg」は別途準備が必要です。                   
+※ 特別な理由がなければMacintoshで動作確認された別のアプリの使用をお薦めします。[類似アプリの詳細はこちら](https://github.com/CSReviser/CaptureStream/wiki/類似アプリ)                       
