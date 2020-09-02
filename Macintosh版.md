@@ -6,5 +6,5 @@ Macintoshをお使いの方はご自身の環境でソースファイルから�
 
 ビルドした「CaptureStream.app」にカーソルを合わせて「Control」キーを押しながらクリック。表示されたメニューから「開く」をクリックしてください。                        
 ※「CaptureStream.app」と同じ階層に「ffmpeg」を置きます。                          
-※「ffmpeg」は別途準備が必要です。                   
+※「ffmpeg」は別途準備が必要です。Mac向けffmpegは[こちら](https://evermeet.cx/ffmpeg/)から入手できるようです。                            
 ※ 特別な理由がなければMacintoshで動作確認された別のアプリの使用をお薦めします。[類似アプリの詳細はこちら](https://github.com/CSReviser/CaptureStream/wiki/類似アプリ)                       
