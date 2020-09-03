@@ -35,5 +35,6 @@ A6:Macintoshの環境がないのでバイナリ(実行ファイル)をビルド
 ただし、特別な理由がなければMacintoshで動作確認された別のアプリの使用をお薦めします。[類似アプリの詳細はこちら](https://github.com/CSReviser/CaptureStream/wiki/類似アプリ)                       
 ***
 Q7:  Windows版で「WindowsによってPCが保護されました」と警告が表示されます。                       
+
 A7:  Windowsでは初回実行時に「WindowsによってPCが保護されました」と警告が表示されますが「詳細情報」をクリックして表示される「実行」をクリックしてください。                
 ***
