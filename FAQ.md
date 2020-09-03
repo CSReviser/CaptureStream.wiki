@@ -34,7 +34,11 @@ Q6:OS:Macintosh版はありませんか？
 A6:Macintoshの環境がないのでバイナリ(実行ファイル)をビルドして評価できません。オリジナルの作者様はMacintoshで開発されていたようですので、お使いのMacintoshでソースファイルからビルドすれば動作する可能性はあります。[詳しくはこちら](https://github.com/CSReviser/CaptureStream/wiki/Macintosh%E7%89%88)をご参照ください。                                    
 ただし、特別な理由がなければMacintoshで動作確認された別のアプリの使用をお薦めします。[類似アプリの詳細はこちら](https://github.com/CSReviser/CaptureStream/wiki/類似アプリ)                       
 ***
-Q7:  Windows版で「WindowsによってPCが保護されました」と警告が表示されます。                       
+Q7:Windows版で「WindowsによってPCが保護されました」と警告が表示されます。                       
 
-A7:  Windowsでは初回実行時に「WindowsによってPCが保護されました」と警告が表示されますが「詳細情報」をクリックして表示される「実行」をクリックしてください。                
+A7:Windowsでは初回実行時に「WindowsによってPCが保護されました」と警告が表示されますが「詳細情報」をクリックして表示される「実行」をクリックしてください。                
+***
+Q8: Macintoshで「開発元を検証できないため開けません。」とメッセージが出て、起動できません。         
+
+A8:Macintoshでは展開したフォルダ 内の「CaptureStream.app」にカーソルを合わせて「Control」キーを押しながらクリック。表示されたメニューから「開く」をクリックします。             
 ***
