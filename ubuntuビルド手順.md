@@ -33,4 +33,4 @@ qmake && make
 ***
 ./CaptureStream            
 ***
-※ffmpegは別途入手する必要があります。
+※ffmpegは別途入手し実行する「CaptureStream」と同じフォルダに置く必要があります。
