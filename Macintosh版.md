@@ -8,4 +8,7 @@ Macintoshをお使いの方はご自身の環境でソースファイルから�
 ※「CaptureStream.app」と同じ階層に「ffmpeg」を置きます。                          
 ※「ffmpeg」は別途準備が必要です。Mac向けffmpegは[こちら](https://evermeet.cx/ffmpeg/)から入手できるようです。                            
 ※「ffmpeg」のMac向の入替え方法は[こちら](http://iwllgiveitatry.com/english/capturestream-2/)のサイトの後半に詳しく説明されています。         
-※ 特別な理由がなければMacintoshで動作確認された別のアプリの使用をお薦めします。[類似アプリの詳細はこちら](https://github.com/CSReviser/CaptureStream/wiki/類似アプリ)                       
+※ 特別な理由がなければMacintoshで動作確認された別のアプリの使用をお薦めします。[類似アプリの詳細はこちら](https://github.com/CSReviser/CaptureStream/wiki/類似アプリ)                                           
+
+
+[Releases](https://github.com/CSReviser/CaptureStream/releases)
