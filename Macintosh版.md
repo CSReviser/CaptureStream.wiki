@@ -11,4 +11,6 @@ Macintoshをお使いの方はご自身の環境でソースファイルから�
 ※ 特別な理由がなければMacintoshで動作確認された別のアプリの使用をお薦めします。[類似アプリの詳細はこちら](https://github.com/CSReviser/CaptureStream/wiki/類似アプリ)                                           
 
 
-リリース情報はこちら[Releases](https://github.com/CSReviser/CaptureStream/releases)
+リリース情報はこちら[Releases](https://github.com/CSReviser/CaptureStream/releases)                                 
+
+[CaptureStream-Macintosh-20200909.zip](https://github.com/CSReviser/CaptureStream/releases/download/20200909/CaptureStream-Macintosh-20200909.zip)                 
