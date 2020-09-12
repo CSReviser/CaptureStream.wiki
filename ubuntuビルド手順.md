@@ -5,9 +5,9 @@ UbuntuはOSやqtの組み合わせで環境が様々あり、OSが32bit/64bit版
 端末から以下の手順でコマンドを実行します。            
 
 
-０．wgetのインストール(初回のみ)         
+０．wgetとffmpegのインストール(初回のみ)         
 ***
-sudo apt install wget
+sudo apt install wget ffmpeg
 ***
 
 １．ワークフォルダの作成       
