@@ -1,3 +1,4 @@
+ここでは hls版のビルド手順を説明しています。通常版のビルド手順は[こちら](https://github.com/CSReviser/CaptureStream/wiki/ubuntuビルド手順 )をご確認ください。            
 UbuntuはOSやqtの組み合わせで環境が様々あり、OSが32bit/64bit版、qtがqt4、qt5など環境に合わせたバイナリでないと動作しない可能性があります。           
 ここでは環境に合うように、ご自身でビルドして頂く手順を示します。リリースバイナリが動作しない場合にお試しください。        
 [ubuntu qt5インストール手順](https://github.com/CSReviser/CaptureStream/wiki/ubuntu-qt5-インストール手順)も参照ください。
