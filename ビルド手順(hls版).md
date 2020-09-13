@@ -8,7 +8,7 @@ UbuntuはOSやqtの組み合わせで環境が様々あり、OSが32bit/64bit版
 
 ０．wgetとffmpegのインストール(初回のみ)         
 ***
-sudo apt install wget ffmpeg
+sudo apt install wget ffmpeg./
 ***
 
 １．ワークフォルダの作成       
