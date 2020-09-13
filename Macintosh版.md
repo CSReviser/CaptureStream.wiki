@@ -13,6 +13,7 @@ Macintoshをお使いの方はご自身の環境でソースファイルから�
 
 リリース情報はこちら[Releases](https://github.com/CSReviser/CaptureStream/releases)                                 
 
+※ githubの「Actions」機能を使ってビルドした実行ファイル。(動作未確認)
 【通常版】                        
 [CaptureStream-Macintosh-20200909.zip](https://github.com/CSReviser/CaptureStream/releases/download/20200909/CaptureStream-Macintosh-20200909.zip)                 
 
