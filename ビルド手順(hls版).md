@@ -30,7 +30,12 @@ cd CaptureStream-hls-master
 qmake && make                
 ***
 
-４．ビルドしたファイルを実行する                          
+４．ffmpegをコピーする            
+***
+cp /usr/bin/ffmpeg                         
+***
+                        
+５．ビルドしたファイルを実行する                                                    
 ***
 ./CaptureStream            
 ***
