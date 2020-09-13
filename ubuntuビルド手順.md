@@ -38,4 +38,4 @@ cp /usr/bin/ffmpeg
 ***
 ./CaptureStream            
 ***
-※ffmpegは実行する「CaptureStream」と同じフォルダに置く必要があります。
+※ffmpegは実行するCaptureStreamと同じフォルダに置く必要があります。
