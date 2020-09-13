@@ -31,7 +31,7 @@ qmake && make
 
 ４．ffmpegをコピーする            
 ***
-cp /usr/bin/ffmpeg                         
+cp /usr/bin/ffmpeg ./                         
 ***
                         
 ５．ビルドしたファイルを実行する                          
