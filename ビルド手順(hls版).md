@@ -17,7 +17,7 @@ mkdir work
 cd work              
 ***
 
-２．ソースファイルの入手と展開         
+２．ソースファイル(hls版)の入手と展開         
 ***
 wget --no-check-certificate https://github.com/CSReviser/CaptureStream-hls/archive/master.tar.gz              
 tar xpvf master.tar.gz        
