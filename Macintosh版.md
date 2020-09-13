@@ -13,4 +13,8 @@ Macintoshをお使いの方はご自身の環境でソースファイルから�
 
 リリース情報はこちら[Releases](https://github.com/CSReviser/CaptureStream/releases)                                 
 
+【通常版】                        
 [CaptureStream-Macintosh-20200909.zip](https://github.com/CSReviser/CaptureStream/releases/download/20200909/CaptureStream-Macintosh-20200909.zip)                 
+
+【独自hls版】
+[CaptureStream-Macintosh-202009012.zip](https://github.com/CSReviser/CaptureStream-hls/releases/download/2020090912/CaptureStream-hls-Macintosh-20200912.zip)                 
