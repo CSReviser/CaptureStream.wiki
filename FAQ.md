@@ -1,5 +1,4 @@
 [トラブルシュート](https://github.com/CSReviser/CaptureStream/wiki/%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%88)、[課題・既知問題](https://github.com/CSReviser/CaptureStream/wiki/課題・既知問題)のページを作成しました。重複する項目がありますが、合わせてご参照ください。
-
 [Discations 掲示板](https://github.com/CSReviser/CaptureStream/discussions)を設置してみました。          
 ***
 Q1:「ダウンロード失敗」と表示される。
