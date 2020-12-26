@@ -13,7 +13,7 @@ Please note this is forked, not the original author’s update, from [OSDN](http
 ### **[Limitations](https://github.com/CSReviser/CaptureStream/wiki/%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85)**
 ### **[FAQ](https://github.com/CSReviser/CaptureStream/wiki/FAQ)**
 ### **[Troubleshooting](https://github.com/CSReviser/CaptureStream/wiki/%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%88)**
-### **[Discations](https://github.com/CSReviser/CaptureStream/discussions)**               
+### **[Discussions](https://github.com/CSReviser/CaptureStream/discussions)**               
 ### **[Codec - mp3](https://github.com/CSReviser/CaptureStream/wiki/%E9%9F%B3%E5%A3%B0%E5%BD%A2%E5%BC%8Fmp3)**
 ### **[Screenshot](https://github.com/CSReviser/CaptureStream/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88)**
 ### **[Author](https://github.com/CSReviser/CaptureStream/wiki/%E4%BD%9C%E8%80%85%E3%83%BB%E6%94%B9%E7%89%88%E8%80%85)**
