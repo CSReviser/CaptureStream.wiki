@@ -4,6 +4,9 @@
 ※ ダウンロードした語学講座のファイルは著作権法で許されている範囲内でご利用ください。               
 ※ 更新を終了して、英語講座に限定し名称も[「CS-English」](https://github.com/CSReviser/CS-English/wiki/CS-English)に変更します。                    
 
+[［NHKゴガクのお知らせ］](https://www2.nhk.or.jp/gogaku/topics.cgi)   
+※ NHKの語学講座の放送日時やストリーミングの日程変更は[NHKゴガクのお知らせ](https://www2.nhk.or.jp/gogaku/topics.cgi) をご確認下さい。                     
+
 [［お知らせ］](https://github.com/CSReviser/CaptureStream/wiki/お知らせ)
 
 [最新版](https://csreviser.github.io/CaptureStream/)      
