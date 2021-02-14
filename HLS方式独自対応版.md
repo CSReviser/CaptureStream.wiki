@@ -2,5 +2,5 @@
 CaptureStreamの公開終了と共にHLS方式独自対応版の公開も終了し、今は入手できませんが、残されたソースコードを元にCaptureStream-hls版（HLS方式独自対応版）を作ってみました。　　                               
 [CaptureStrea-hls（HLS方式独自対応版）](https://github.com/CSReviser/CaptureStream-hls/blob/master/README.md/)                       
 
-ファイルのダウンロードにffmpegを使用していないのでffmpegｄのHLS方式ダウンロードが上手く動作しない環境でも動作する可能性があります。               
+ファイルのダウンロードにffmpegを使用していないのでffmpegでのHLS方式ダウンロードが上手く動作しない環境でも動作する可能性があります。               
 但し、openssl.exe(Windowsの場合)の準備が別途必要です。                                　　　　　　　　
