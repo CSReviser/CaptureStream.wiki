@@ -8,4 +8,10 @@ Macintoshをお使いの方はご自身の環境でソースファイルから�
 ※ CaptureStream.app内、「CaptureStream」と同じ階層に「ffmpeg」を置きます。                          
 ※「ffmpeg」は別途準備が必要です。Mac向けffmpegは[こちら](https://evermeet.cx/ffmpeg/)から入手できるようです。                            
 ※「ffmpeg」のMac向の入替え方法は[こちら](http://iwllgiveitatry.com/english/capturestream-2/)のサイトの後半に詳しく説明されています。         
-※ 特別な理由がなければMacintoshで動作確認された別のアプリの使用をお薦めします。[類似アプリの詳細はこちら](https://github.com/CSReviser/CaptureStream/wiki/類似アプリ)                                           
+※ 特別な理由がなければMacintoshで動作確認された別のアプリの使用をお薦めします。[類似アプリの詳細はこちら](https://github.com/CSReviser/CaptureStream/wiki/類似アプリ)            
+
+
+※ macOSやLinux ＯＳでWindowsアプリを動作させる「Wine」を使ってWindows版を動作させる方法もあります。
+UbuntuでWineを使ってWindows版が動作することは確認済みです。macOS環境がないので動作確認出来ませんが、動作する可能性はあります。参考にmacOSでWineを使ってWindowsアプリを動作させる例のサイトのリンクを貼っておきます。            
+
+[Wine 4 を利用してmacOSでWindowsアプリを動かそう](https://weblabo.oscasierra.net/wine4-macos/)                               
