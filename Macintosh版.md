@@ -11,6 +11,11 @@ Macintoshをお使いの方はご自身の環境でソースファイルから�
 ※ 特別な理由がなければMacintoshで動作確認された別のアプリの使用をお薦めします。[類似アプリの詳細はこちら](https://github.com/CSReviser/CaptureStream/wiki/類似アプリ)            
 
 
+※macOSやLinux OSでWindowsアプリを動作させる「Wine」の公式版は最近のmacOSでは使えないようですが、[「WineskinServer」](https://github.com/Gcenx/WineskinServer)でWin32アプリを最新のmacOS上で動作させることができる可能性があるようです。       
+[無料でWin32/64アプリがBig Surで動作! Apple M1も対応の「WineskinServer」](https://pc.watch.impress.co.jp/docs/column/nishikawa/1332743.html)
+
+【以下は古い情報】
+---------------------------------------------------
 ※ macOSやLinux ＯＳでWindowsアプリを動作させる「Wine」を使ってWindows版を動作させる方法もあります。
 UbuntuでWineを使ってWindows版が動作することは確認済みです。macOS環境がないので動作確認出来ませんが、動作する可能性はあります。参考にmacOSでWineを使ってWindowsアプリを動作させる例のサイトのリンクを貼っておきます。            
 
