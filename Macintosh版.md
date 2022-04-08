@@ -12,7 +12,9 @@ Macintoshをお使いの方はご自身の環境でソースファイルから�
 
 
 ※macOSやLinux OSでWindowsアプリを動作させる「Wine」の公式版は最近のmacOSでは使えないようですが、[「WineskinServer」](https://github.com/Gcenx/WineskinServer)でWin32アプリを最新のmacOS上で動作させることができる可能性があるようです。       
-[無料でWin32/64アプリがBig Surで動作! Apple M1も対応の「WineskinServer」](https://pc.watch.impress.co.jp/docs/column/nishikawa/1332743.html)
+[無料でWin32/64アプリがBig Surで動作! Apple M1も対応の「WineskinServer」](https://pc.watch.impress.co.jp/docs/column/nishikawa/1332743.html)           
+[macOSはWineを活用するともっと便利になる](https://officeforest.org/wp/2019/03/16/macos%E3%81%AFwine%E3%82%92%E6%B4%BB%E7%94%A8%E3%81%99%E3%82%8B%E3%81%A8%E3%82%82%E3%81%A3%E3%81%A8%E4%BE%BF%E5%88%A9%E3%81%AB%E3%81%AA%E3%82%8B/)               
+
 
 【以下は古い情報】
 ---------------------------------------------------
