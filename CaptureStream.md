@@ -2,7 +2,7 @@
 こちらは[OSDN](https://osdn.net/projects/capturestream/)からの派生版であり、オリジナル作者による改版ではない事にご注意下さい。  
 尚、2020年度のNHKゴガクHPのリニューアル(らじる★らじる)には非対応です。らじる配信講座をご希望の方は対応アプリをご利用ください。[類似アプリ](https://github.com/CSReviser/CaptureStream/wiki/類似アプリ)                
 ※ 録音した語学講座のファイルは著作権法で許されている範囲内でご利用ください。               
-※ 更新を終了して、英語講座に限定し名称も[「CS-English」](https://github.com/CSReviser/CS-English/wiki/CS-English)に変更します。                    
+※ 更新を終了して、英語講座に限定し名称も[「語学講座CS【English】」](https://github.com/CSReviser/CS-English/wiki/CS-English)に変更します。                    
 
 [［NHKゴガクのお知らせ］](https://www2.nhk.or.jp/gogaku/topics.cgi)   
 ※ NHKの語学講座の放送日時やストリーミングの日程変更は[NHKゴガクのお知らせ](https://www2.nhk.or.jp/gogaku/topics.cgi) をご確認下さい。                     
